@@ -1,0 +1,8 @@
+{
+  "name": "SecureRBAC AI Portal",
+  "description": "A robust Role-Based Access Control (RBAC) system featuring secure sign-up/sign-in flows, dynamic dashboard redirection, and role-specific AI insights powered by Gemini 3 Flash.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
